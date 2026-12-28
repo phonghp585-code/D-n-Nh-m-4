@@ -1,8 +1,4 @@
-"""
-    pip install numpy matplotlib
-    python ve_bieu_do_giong_bao_cao.py
 
-"""
 import os
 import numpy as np
 import matplotlib.pyplot as plt
